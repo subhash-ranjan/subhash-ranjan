@@ -6,7 +6,7 @@
 
 <p align="left">
 
-- Building up expertise on Python, AI/ML, Data science.
+- Building up expertise on Python, AI/ML, Data science, RAG, MCP.
 - Expert on NodeJs platform with 5 and half years of experience (React, Next.Js, React Native).
 
 </p>
