@@ -7,7 +7,7 @@
 <p align="left">
 
 - Building up expertise on Python, AI/ML, Data science, RAG, MCP, Vector DB.
-- Expert on NodeJs platform with 5 and half years of experience (React, Next.Js, React Native).
+- Expert on NodeJs platform with 8 years of experience (React, Next.Js, React Native).
 
 </p>
 
