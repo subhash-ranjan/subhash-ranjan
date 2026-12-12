@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm subhash</h1>
-<h3 align="center">Senior full stack engineer with 15 years of experience in managing, designing, and developing applications.</h3>
+<h3 align="center">Senior full stack engineer with 15 years of experience in applications and system design.</h3>
 
 
 <h3 align="left">NOW:</h3>
