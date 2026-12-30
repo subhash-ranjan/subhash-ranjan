@@ -6,7 +6,7 @@
 
 <p align="left">
 
-- Building up expertise on Python, AI/ML, Data science, RAG, MCP, Vector DB.
+- Building up expertise on Python, AI/ML, Data science, RAG, MCP, Vector DB, Agentic AI.
 - Expert on NodeJs platform with 8 years of experience (React, NextJs, React Native).
 </p>
 
